@@ -1,0 +1,2554 @@
+[
+  {
+    "dsoName": "Åbjørakraft Kolsvik Kraftverk",
+    "mgaName": "ÅBJØRA1",
+    "mgaCode": "50YPNSEFF2JDKOQ0",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS",
+    "mgaName": "AEN1 RN",
+    "mgaCode": "50YH5AGNQTL5BB-A",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS",
+    "mgaName": "AEN2 DN",
+    "mgaCode": "50Y5D--B24-C1JHP",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS",
+    "mgaName": "AEN3 DN",
+    "mgaCode": "50YCOAEJS8D8ZDX8",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS",
+    "mgaName": "AEN5 RN",
+    "mgaCode": "50YL0IMY4GSHCT96",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Alcoa",
+    "mgaName": "ALCOA1",
+    "mgaCode": "50YVCP70-7FS806D",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Alcoa",
+    "mgaName": "ALCOA2",
+    "mgaCode": "50Y2L9YUK1TLY4RT",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Alut AS",
+    "mgaName": "ALTA1",
+    "mgaCode": "50YQEIHWZ0UDKD6V",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Noranett Andøy AS",
+    "mgaName": "ANDØY1",
+    "mgaCode": "50YXAX41F0D6GEAG",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Straumnett AS",
+    "mgaName": "ÅRDAL1",
+    "mgaCode": "50YFTXZSBHB4RT8M",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Sygnir AS",
+    "mgaName": "AURL1",
+    "mgaCode": "50Y-AABJ1ZGH7DNR",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Havnett AS",
+    "mgaName": "AUSTEV1",
+    "mgaCode": "50YF24Q59G7S-0ZZ",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Bindal Kraftlag Nett",
+    "mgaName": "BINDAL1",
+    "mgaCode": "50YEW05YGOPNS9FC",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "BKK AS",
+    "mgaName": "BKKN1",
+    "mgaCode": "50YK95649Y18F01O",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "BKK AS",
+    "mgaName": "BKKN2",
+    "mgaCode": "50YWZ1VEKD6TVBTU",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "BKKP10 ULVIK",
+    "mgaCode": "50YFJ3JTN10BUD67",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "BKKP11 KJØSN",
+    "mgaCode": "50Y1LXW7AD5LYRDU",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "BKKP1 NYGARD",
+    "mgaCode": "50Y3EDLOQJ2G9YIM",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "BKKP2 DALE",
+    "mgaCode": "50Y570F2MKB1CA2R",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "BKKP3 STEINSL",
+    "mgaCode": "50YBHOBGFUXZSBHS",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "BKKP4 EVANG",
+    "mgaCode": "50YK0YFRAFCFIVB7",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "BKKP5 MATRE",
+    "mgaCode": "50Y1HLYVFRBBS-85",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "BKKP6 MYSTER",
+    "mgaCode": "50YH88--EMXCTBWN",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "BKKP7 SAMN",
+    "mgaCode": "50YEKD6TVBTX6FRS",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "BKKP9 D",
+    "mgaCode": "50Y4P7G0GQK0M3SB",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Borregaard AS",
+    "mgaName": "BRG1",
+    "mgaCode": "50YEXY4C8R2BT72T",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Clemens Kraft, Nett",
+    "mgaName": "CLEMENS1",
+    "mgaCode": "50Y4RT8QU41O-DDF",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Enida AS",
+    "mgaName": "DALANE1",
+    "mgaCode": "50YEMI5CS7HCAV0Z",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "DE Nett AS",
+    "mgaName": "DRANGE1",
+    "mgaCode": "50Y30AIV109NI571",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Fjellnett AS",
+    "mgaName": "EIDEF1",
+    "mgaCode": "50YRC1DGCBRDXJG4",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elvia AS",
+    "mgaName": "EIDSIVA-D",
+    "mgaCode": "50YWO-6UUIJ4BF1D",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elvia AS",
+    "mgaName": "EIDSIVA-R",
+    "mgaCode": "50YGGB1G-8E5D7BY",
+    "mgaType": "REGIONAL",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elkem AS Nett",
+    "mgaName": "ELKEM BJ1",
+    "mgaCode": "50YC-7C9CR189BV3",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elkem AS Nett",
+    "mgaName": "ELKEM FI1",
+    "mgaCode": "50YL9EDRUXP9FF1K",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elkem AS Nett",
+    "mgaName": "ELKEM SI1",
+    "mgaCode": "50YNG9WYEW-9BU37",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elkem AS Nett",
+    "mgaName": "ELKEM TH1",
+    "mgaCode": "50Y0EU2USN0-B3DA",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Equinor ASA Nett",
+    "mgaName": "EQUINOR1",
+    "mgaCode": "50YTBW9C971AFSEY",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Equinor ASA Nett",
+    "mgaName": "EQUINOR3",
+    "mgaCode": "50YZSBHB4RT8QU4V",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Equinor ASA Nett",
+    "mgaName": "EQUINOR4",
+    "mgaCode": "50YG1I6VRHZRIV1N",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Equinor ASA Nett",
+    "mgaName": "EQUINOR5",
+    "mgaCode": "50YVL0UMY5SSHCTU",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Equinor ASA Nett",
+    "mgaName": "EQUINOR6",
+    "mgaCode": "50YH5GGNQTL4BB-N",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Equinor ASA Nett",
+    "mgaName": "EQUINOR7",
+    "mgaCode": "50YQGPCG0GQL0YFG",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Equinor ASA Nett",
+    "mgaName": "EQUINOR8",
+    "mgaCode": "50YA0BA2EG88ZN8I",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eramet Norway AS",
+    "mgaName": "ERAM KVIN",
+    "mgaCode": "50Y6FR0SF1DC0L-D",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "BKK AS",
+    "mgaName": "ETNE1",
+    "mgaCode": "50YEIXYEFG0K7E4R",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Bømlo Kraftnett AS",
+    "mgaName": "FINNÅS1",
+    "mgaCode": "50YOPNSFFF3EDLOJ",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Finnfjord AS Nett",
+    "mgaName": "FINNF1",
+    "mgaCode": "50YKRI72316VPWCJ",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Midtnett AS",
+    "mgaName": "FLESB1",
+    "mgaCode": "50YJ2G9YIK1HMY4Q",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Nettselskapet AS",
+    "mgaName": "FOSEN1",
+    "mgaCode": "50YC9N3IBEIX7JFB",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Lysna AS",
+    "mgaName": "FUSA1",
+    "mgaCode": "50YRGBS98QGPCG02",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Gassco AS",
+    "mgaName": "GASSCO1",
+    "mgaCode": "50YGYIXLO8PZT64N",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS",
+    "mgaName": "GLITRE D1",
+    "mgaCode": "50YCOPYG1IWFK057",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS",
+    "mgaName": "GLITRE D2",
+    "mgaCode": "50YRT8QU3DO-PD0S",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS",
+    "mgaName": "GLITRE D3",
+    "mgaCode": "50YCHY2WEAAGD713",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS",
+    "mgaName": "GLITRE D4",
+    "mgaCode": "50YQL0YFSA30AIVK",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS (tidl. Glitre Energi Nett - Reg.n.)",
+    "mgaName": "GLITRE R1",
+    "mgaCode": "50YYCCAVRRQUHNTV",
+    "mgaType": "REGIONAL",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS (tidl. Glitre Energi Nett - Reg.n.)",
+    "mgaName": "GLITRE R2",
+    "mgaCode": "50YHDDCGA4AUF2GK",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS (tidl. Glitre Energi Nett - Reg.n.)",
+    "mgaName": "GLITRE R3",
+    "mgaCode": "50Y5AYDXGP9PZT7T",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Glitre Nett AS (tidl. Glitre Energi Nett - Reg.n.)",
+    "mgaName": "GLITRE R4",
+    "mgaCode": "50Y13TNTALLZ12XG",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Godfarfoss Kraft AS",
+    "mgaName": "GODFAR",
+    "mgaCode": "50YXN2WO07VUJEVL",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elvia AS",
+    "mgaName": "HAFSL1",
+    "mgaCode": "50Y2VA2X6F00RRCT",
+    "mgaType": "REGIONAL",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hallingdal Kraftnett AS",
+    "mgaName": "HALL1",
+    "mgaCode": "50YUETHL4LVP30DB",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Noranett AS",
+    "mgaName": "HÅLOG1",
+    "mgaCode": "50YG0XDE4AKRI72D",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Noranett AS",
+    "mgaName": "HÅLOG5",
+    "mgaCode": "50YOEWOGS0MMA5MV",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Lucerna AS",
+    "mgaName": "HAMM1",
+    "mgaCode": "50YWZ9LMV1ZFT6HK",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Indre Hordaland Kraftnett AS",
+    "mgaName": "HARD1",
+    "mgaCode": "50Y09NI57T7CCAVM",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Fagne AS",
+    "mgaName": "HAUGAL1",
+    "mgaCode": "50YYEW-9BU3UI3GF",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Fagne AS",
+    "mgaName": "HAUGAL10",
+    "mgaCode": "50Y6XBUTF1E25L67",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Fagne AS",
+    "mgaName": "HAUGAL2",
+    "mgaCode": "50YQAA6XBU3F1E22",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Fagne AS",
+    "mgaName": "HAUGAL3",
+    "mgaCode": "50YELC1--Z0QW1EG",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Fagne AS",
+    "mgaName": "HAUGAL4",
+    "mgaCode": "50YJ3D8H9MFHMJTV",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Fagne AS",
+    "mgaName": "HAUGAL6",
+    "mgaCode": "50YERAQDH1TRM1ZL",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Fagne AS",
+    "mgaName": "HAUGAL7",
+    "mgaCode": "50Y3CU83XFNNMQD8",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Fagne AS",
+    "mgaName": "HAUGAL9",
+    "mgaCode": "50YN124-C1JC80GY",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Linea AS",
+    "mgaName": "HELGEL1",
+    "mgaCode": "50YWA5YGOPNSFFFV",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Føie AS – Hemsedal",
+    "mgaName": "HEMSED1",
+    "mgaCode": "50Y013HNTAMLZ024",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Herøya Nett AS",
+    "mgaName": "HERØYA1",
+    "mgaCode": "50YOAK9N0B00W96R",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hafslund Kraft AS Nett",
+    "mgaName": "HEV1 HALL",
+    "mgaCode": "50YMLZQTL4NB9WMP",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hafslund Kraft AS Nett",
+    "mgaName": "HEV2 SOLB",
+    "mgaCode": "50YFETG-MIFRIAMA",
+    "mgaType": "PRODUCTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hafslund Kraft AS Nett",
+    "mgaName": "HEV3 AURL",
+    "mgaCode": "50YTALLZ12XGNG9R",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hafslund Kraft AS Nett",
+    "mgaName": "HEV4 REND",
+    "mgaCode": "50Y8R01DACCR1YK0",
+    "mgaType": "PRODUCTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hafslund Kraft AS Nett",
+    "mgaName": "HEV5 KONG",
+    "mgaCode": "50YAL7BGP5A6XBUV",
+    "mgaType": "PRODUCTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hafslund Kraft AS Nett",
+    "mgaName": "HEV6 FRAM",
+    "mgaCode": "50Y0WS0FL1T0CFYV",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hafslund Kraft AS Nett",
+    "mgaName": "HEV7 HARP",
+    "mgaCode": "50Y1B-1DFY7ZM8KA",
+    "mgaType": "PRODUCTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Høland og Setskog Elverk AS",
+    "mgaName": "HØLSET1",
+    "mgaCode": "50Y8EXMUC8RSBTYY",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Asker Nett AS",
+    "mgaName": "HURUM1",
+    "mgaCode": "50YDGCBR1XJACOAG",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Aluminium AS Nett",
+    "mgaName": "HYDROAL1",
+    "mgaCode": "50YANHAWZEW-96U4",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Aluminium AS Nett",
+    "mgaName": "HYDROAL2",
+    "mgaCode": "50YRBR0W97K0FFB6",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Aluminium AS Nett",
+    "mgaName": "HYDROAL3",
+    "mgaCode": "50YEDLOQJ2G9YIKA",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Aluminium AS Nett",
+    "mgaName": "HYDROAL4",
+    "mgaCode": "50YJS8D8ZDXWB2AT",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Aluminium AS Nett",
+    "mgaName": "HYDROAL5",
+    "mgaCode": "50YIJ4BF1C0FUEV4",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Aluminium AS Nett",
+    "mgaName": "HYDROAL6",
+    "mgaCode": "50Y6ANDMGD-PNHY3",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Norsk Hydro ASA",
+    "mgaName": "HYDROASA1",
+    "mgaCode": "50YEDA404O-ZADGU",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Energi AS nett",
+    "mgaName": "HYDROEN1",
+    "mgaCode": "50YCEKGR33FHP7TM",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Energi AS nett",
+    "mgaName": "HYDROEN2",
+    "mgaCode": "50YVH8AL7BHE5AX0",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Energi AS nett",
+    "mgaName": "HYDROEN3",
+    "mgaCode": "50Y8O8BDMJ1DZSO9",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Energi AS nett",
+    "mgaName": "HYDROEN4",
+    "mgaCode": "50YZC-B3DBEIX7EX",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Energi AS nett",
+    "mgaName": "HYDROEN5",
+    "mgaCode": "50YW97K0FFBFU4G0",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Energi AS nett",
+    "mgaName": "HYDROEN6",
+    "mgaCode": "50YFJV1DPD8P65N2",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hydro Energi AS nett",
+    "mgaName": "HYDROEN7",
+    "mgaCode": "50YFSA30AIVB09NT",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Stram AS",
+    "mgaName": "ISE1",
+    "mgaCode": "50YI3GF1O0QUEU16",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elinett AS",
+    "mgaName": "ISTAD1",
+    "mgaCode": "50YNDCT-QFBCAF1B",
+    "mgaType": "REGIONAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Jæren Everk AS",
+    "mgaName": "JÆREN1",
+    "mgaCode": "50YCPAKPMW8ELMVH",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Bane NOR Nett",
+    "mgaName": "JBV1",
+    "mgaCode": "50YBJUGQFT6M6GA8",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Bane NOR Nett",
+    "mgaName": "JBV2",
+    "mgaCode": "50YWEMMLP6DC0BBV",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Bane NOR Nett",
+    "mgaName": "JBV3",
+    "mgaCode": "50Y16W15D--B24-9",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Bane NOR Nett",
+    "mgaName": "JBV4",
+    "mgaCode": "50Y-CC8CR1D9AVRE",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Bane NOR Nett",
+    "mgaName": "JBV5",
+    "mgaCode": "50YMGD-DNIYVCP7J",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Bane NOR Nett",
+    "mgaName": "JBV6",
+    "mgaCode": "50YLNG1D6VFHZFJ1",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Bane NOR Nett",
+    "mgaName": "JBV7",
+    "mgaCode": "50Y1JH80G81CE658",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Bane NOR Nett",
+    "mgaName": "JBV8",
+    "mgaCode": "50Y2L6W7BD6L8SET",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Hafslund Oslo Celsio AS",
+    "mgaName": "KEA1",
+    "mgaCode": "50YDALCBGQAA6XBR",
+    "mgaType": "PRODUCTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "KE Nett AS",
+    "mgaName": "KLEPP1",
+    "mgaCode": "50YSDO88PX5N1M40",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Eviny Fornybar Nett",
+    "mgaName": "KOGEN1",
+    "mgaCode": "50Y1S70T2CZZOC-T",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Vestmar Nett AS",
+    "mgaName": "KRAGERØ1",
+    "mgaCode": "50Y-7FS806KF24QR",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Norefjell Nett AS",
+    "mgaName": "KRØD1",
+    "mgaCode": "50Y-DNIYJ0PY0-73",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Ymber Produksjon AS",
+    "mgaName": "KVÆN1",
+    "mgaCode": "50YDZFTCHY2WEAA8",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Haringnett AS",
+    "mgaName": "KVAM1",
+    "mgaCode": "50YFCPBKPMW89LMV",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Haringnett AS",
+    "mgaName": "KVAM2",
+    "mgaCode": "50Y7IG8DNEE3UFSC",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "BKK AS",
+    "mgaName": "KVINN1",
+    "mgaCode": "50YSZ-6KF24QV9GW",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Sygnir AS",
+    "mgaName": "LÆRDAL1",
+    "mgaCode": "50YXJGCOFEJSDD9P",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elmea AS Nett",
+    "mgaName": "LOFOT1",
+    "mgaCode": "50Y9G7S-0Z1EKQEJ",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Breheim Nett",
+    "mgaName": "LUSTER1",
+    "mgaCode": "50YD717RC1DGCBRP",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Lnett AS",
+    "mgaName": "LYSEN1",
+    "mgaCode": "50YCZB13IFD7GEYO",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Lyse Produksjon AS Nett",
+    "mgaName": "LYSEP1",
+    "mgaCode": "50Y7DCRCBIGCBQDJ",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Lyse Produksjon AS Nett",
+    "mgaName": "LYSEP2",
+    "mgaCode": "50YQI2K87UJ1TLX1",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Meløy Nett AS",
+    "mgaName": "MELØY1",
+    "mgaCode": "50YEX5B2A58OEBDO",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Svabo Industrinett AS",
+    "mgaName": "MIP1",
+    "mgaCode": "50YSPK-YF0AFCFU2",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Midtnett AS",
+    "mgaName": "MNBUS1",
+    "mgaCode": "50YTYV25BUV195OX",
+    "mgaType": "REGIONAL",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Mostraum Nett AS",
+    "mgaName": "MODALEN",
+    "mgaCode": "50YK1DZ108BH-069",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Linja AS",
+    "mgaName": "MØRE1",
+    "mgaCode": "50YX63R0GG18C0GD",
+    "mgaType": "REGIONAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Linja AS",
+    "mgaName": "MØRE2",
+    "mgaCode": "50YSGLKY01XGMG88",
+    "mgaType": "REGIONAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Føre AS",
+    "mgaName": "MTEL1",
+    "mgaCode": "50YVFCNFEJSDD88E",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Mellom AS",
+    "mgaName": "NEAS1",
+    "mgaCode": "50Y98QGPCG0GQL0T",
+    "mgaType": "REGIONAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elinett AS",
+    "mgaName": "NESSET1",
+    "mgaCode": "50YDDADS2EACXSFY",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Nordkraft Industrinett AS",
+    "mgaName": "NKIND1",
+    "mgaCode": "50YB1CA2FH98-O9Q",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Nordkraft Magasin AS Nett",
+    "mgaName": "NKMAG1",
+    "mgaCode": "50Y3NYY9CF7M-TFE",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Arva AS",
+    "mgaName": "NLANDSN1",
+    "mgaCode": "50Y0PZ1-8GH-06KI",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Arva AS",
+    "mgaName": "NLANDSN2",
+    "mgaCode": "50Y2UI3GR1N0QUER",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Norgesnett AS",
+    "mgaName": "NNAS ASKØY",
+    "mgaCode": "50YZSOZBH-PXFAUA",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Norgesnett AS",
+    "mgaName": "NNAS FOLLO",
+    "mgaCode": "50YEBDMK1DZ108B3",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Norgesnett AS",
+    "mgaName": "NNAS FREDR",
+    "mgaCode": "50Y1CE65XL6JU3Q7",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Noranett AS",
+    "mgaName": "NORDKR1",
+    "mgaCode": "50YX5N1M4DODBDMX",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Noranett AS",
+    "mgaName": "NORDKR6",
+    "mgaCode": "50YXGZG95YD5Z9BW",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Føie AS",
+    "mgaName": "NORE1",
+    "mgaCode": "50YKS0WCQ4EVQH6Z",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Nordic paper",
+    "mgaName": "NORPAP",
+    "mgaCode": "50YA7IG8DMEE3TFZ",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Klive AS",
+    "mgaName": "NØSTERD1",
+    "mgaCode": "50YWCGS0AMA5M326",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Klive AS",
+    "mgaName": "NØSTERD2",
+    "mgaCode": "50YT4QWAA7SOPNSC",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Everket AS",
+    "mgaName": "NOTOD1",
+    "mgaCode": "50YFF2JDKOQJ2L9X",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Everket AS",
+    "mgaName": "NOTOD2",
+    "mgaCode": "50YMCULDQZJJF3KS",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Kystnett AS",
+    "mgaName": "NSALTEN1",
+    "mgaCode": "50YE3BCAFSY2MXW1",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Kystnett AS",
+    "mgaName": "NSALTEN2",
+    "mgaCode": "50YFU4BCDYUAB17T",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Norske Skog Skogn AS, Nett",
+    "mgaName": "NSSKOGN1",
+    "mgaCode": "50YAJDAXAKFVSAM4",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Tensio TN AS",
+    "mgaName": "NTE1",
+    "mgaCode": "50YO0VH7AL7BGP59",
+    "mgaType": "REGIONAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Tensio TN AS",
+    "mgaName": "NTE2",
+    "mgaCode": "50YWZEW-96U3IJ4S",
+    "mgaType": "REGIONAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Tensio TN AS",
+    "mgaName": "NTE3",
+    "mgaCode": "50Y1JUU58B3IWPBF",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Tensio TN AS",
+    "mgaName": "NTE4",
+    "mgaCode": "50YPFXPHT1NNB6NF",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Nordvest Nett AS",
+    "mgaName": "NVEST1",
+    "mgaCode": "50Y1YC9M3HNJTW61",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elvenett AS",
+    "mgaName": "ØEIKER1",
+    "mgaCode": "50YP65NDMGD-DNIE",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Østfold Energi AS",
+    "mgaName": "ØFOLD1",
+    "mgaCode": "50Y06KAT4QWAA7SV",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Østfold Energi AS",
+    "mgaName": "ØFOLD2",
+    "mgaCode": "50Y-Z0QKQEJIWZ1Z",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Østfold Energi AS",
+    "mgaName": "ØFOLD3",
+    "mgaCode": "50YHNBGFTXZSBHB6",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Østfold Energi AS",
+    "mgaName": "ØFOLD4",
+    "mgaCode": "50YFDY3326KQWDPO",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Nettselskapet AS",
+    "mgaName": "ORKDAL1",
+    "mgaCode": "50Y4FKRH6EFDBV0I",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Otra Kraft DA Nett",
+    "mgaName": "OTRA2",
+    "mgaCode": "50YUC8RSBTY2WEMN",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Otra Kraft DA Nett",
+    "mgaName": "OTRA3",
+    "mgaCode": "50YT3P2SWG530EB5",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Elvia AS",
+    "mgaName": "RAKKE1",
+    "mgaCode": "50Y26E4PXYW0BHOE",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "RK Nett AS",
+    "mgaName": "RAUL1",
+    "mgaCode": "50YDPGOCG1SQK0YG",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Romsdalsnett AS",
+    "mgaName": "RAUMA1",
+    "mgaCode": "50YDOS-QFGHFK17L",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Area Nett AS",
+    "mgaName": "REPVÅG1",
+    "mgaCode": "50YBD6LZSE57I49Q",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Føie AS",
+    "mgaName": "RINGER1",
+    "mgaCode": "50Y3E31ZC9MFHNJ3",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Føie AS",
+    "mgaName": "RINGER2",
+    "mgaCode": "50YGFUXZSBHB4RTL",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "R-Nett AS",
+    "mgaName": "ROLLAG1",
+    "mgaCode": "50YRAFCFIVBCEMIH",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Viermie AS",
+    "mgaName": "RØROS1",
+    "mgaCode": "50Y56IKSAWCQGEVI",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "AS Saudefaldene Nett",
+    "mgaName": "SAUDEF1",
+    "mgaCode": "50Y0G81CE65XXBJB",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Norske Skog Saugbrugs AS, Nett",
+    "mgaName": "SAUGB1",
+    "mgaCode": "50YNTAMLZ02YANH4",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Sør Aurdal Energi AS Nett",
+    "mgaName": "SAURD1",
+    "mgaCode": "50YF2GCFETG-MIFT",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Linja AS",
+    "mgaName": "SFE1",
+    "mgaCode": "50Y4F26BF0CRRCDE",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Linja AS",
+    "mgaName": "SFE2",
+    "mgaCode": "50YP-ZBEG9O0VH8J",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Linja AS",
+    "mgaName": "SFE3",
+    "mgaCode": "50Y7Q1NT7E5QLMKX",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Linja AS",
+    "mgaName": "SFE4",
+    "mgaCode": "50YRHZQIU1OOD8PZ",
+    "mgaType": "REGIONAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "SFE AS – Netteier",
+    "mgaName": "SFEPN1",
+    "mgaCode": "50YOEWOFS0MLA5M8",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Shell Energy Nett",
+    "mgaName": "SHELL1",
+    "mgaCode": "50YYJ0PY0-7FSZ-2",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Sira-Kvina kraftselskap Nett",
+    "mgaName": "SIRAKP1",
+    "mgaCode": "50YXGP9PZT7VC-7A",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Siso Energi AS",
+    "mgaName": "SISO1",
+    "mgaCode": "50YVATX6FR0RF0DJ",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK1",
+    "mgaCode": "50YU5Z1UDWDB2VA4",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK10",
+    "mgaCode": "50YEJGQ2FFHP72LD",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK11",
+    "mgaCode": "50YYF0AFCFUVBCDH",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK12",
+    "mgaCode": "50YQFT6M6GAKCPAW",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK17",
+    "mgaCode": "50YX6F00RRCDOAKV",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK2",
+    "mgaCode": "50YA5OQGEV1TBEER",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK21",
+    "mgaCode": "50YEMMLPCDC0BBIL",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK22",
+    "mgaCode": "50YA4AUF2GCFETGA",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK23",
+    "mgaCode": "50YN0B00W96JCEKZ",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK24",
+    "mgaCode": "50YDBS-QFBBAE171",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK25",
+    "mgaCode": "50YPMW8ELMVD8RTW",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK26",
+    "mgaCode": "50YMIFRIAMVGGB13",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK27",
+    "mgaCode": "50YOG1D6VFHZFJV8",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK28",
+    "mgaCode": "50YR33FHP7TGNDCO",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK29",
+    "mgaCode": "50YBEEDA4AGO98FG",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK3",
+    "mgaCode": "50Y-8E5D7BRHEGPN",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK30",
+    "mgaCode": "50YA4AGO98FDG8OQ",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK31",
+    "mgaCode": "50YDPD8P65NDMGD3",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK32",
+    "mgaCode": "50Y-QFBCAF1Y2L6K",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK33",
+    "mgaCode": "50Y4G140BEK019BB",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK35",
+    "mgaCode": "50YHY2WEAAGD7DCH",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK36",
+    "mgaCode": "50YDNIYVCP70-7F5",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK37",
+    "mgaCode": "50YW7HZD80JRSQVJ",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK38A",
+    "mgaCode": "50Y7BD6L8SEA7IGN",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK38B",
+    "mgaCode": "50YG8OAUTD9LCBGK",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK39",
+    "mgaCode": "50YUTD9LCBGPAA5U",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK4",
+    "mgaCode": "50YBI6AGORTM5BCV",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK40",
+    "mgaCode": "50Y806KF24Q59G7M",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK41",
+    "mgaCode": "50YDNEE3UFS0CZBP",
+    "mgaType": "PRODUCTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK42",
+    "mgaCode": "50YIG8DMEE33KR19",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK43",
+    "mgaCode": "50YLN2KO07IUJEV5",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK44",
+    "mgaCode": "50YCBIGCBQDXVFCJ",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK45",
+    "mgaCode": "50Y-0Z1EKQEJIW-P",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK46",
+    "mgaCode": "50Y3IFD7GEYETYVC",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK47",
+    "mgaCode": "50YBSCSFJ3JTN100",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK48",
+    "mgaCode": "50YAA56NU2K1J2AJ",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK49",
+    "mgaCode": "50YNU2K1J2ALBFA1",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK50",
+    "mgaCode": "50YVEKE7UWBTX63O",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK51",
+    "mgaCode": "50YUD63DLYE3CQLA",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK52",
+    "mgaCode": "50Y5BUV195O1FQ49",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK53",
+    "mgaCode": "50YZG1EIFC7GEYJY",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK54",
+    "mgaCode": "50YFEJSDD88QX5NG",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK55",
+    "mgaCode": "50YAVAFFDY3326KU",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK56",
+    "mgaCode": "50Y0GG18C0G-CRBP",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK57",
+    "mgaCode": "50YTBJJIMGAG-88J",
+    "mgaType": "PRODUCTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK58",
+    "mgaCode": "50YBFAJG0MW0X5D8",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK59",
+    "mgaCode": "50YWDPO125-DQJCE",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK5A",
+    "mgaCode": "50YG0MW0X5DEXY3M",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK5B",
+    "mgaCode": "50Y1W9YF0AFCFU4J",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK6",
+    "mgaCode": "50YILDZA3SCEWCG0",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK60",
+    "mgaCode": "50Y0AZ0C9X6LL6EX",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK61",
+    "mgaCode": "50YYV2ABUV0E5O0A",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK62",
+    "mgaCode": "50YJ2ALBFAJG0MWG",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK63",
+    "mgaCode": "50YTMJT5BUJSA5O9",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK64",
+    "mgaCode": "50YDGJY9FAI0YEGH",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK65",
+    "mgaCode": "50Y-Q5-R1AYXMAY0",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK66",
+    "mgaCode": "50YFY1B8W5KK5DH5",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK67",
+    "mgaCode": "50YD2GWGW30E1C5R",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK68",
+    "mgaCode": "50YBLTJ84537X07F",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK69",
+    "mgaCode": "50YX65DGIBX71QAJ",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK7",
+    "mgaCode": "50YCDYUAB17HOF4W",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK70",
+    "mgaCode": "50Y6ZE5-AC33VJ4U",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK71",
+    "mgaCode": "50Y5JPLVY8KMU0Y9",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK72",
+    "mgaCode": "50Y3NZY9CF7N-TFZ",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK73",
+    "mgaCode": "50YCNAEJS8D8ZDXK",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK74",
+    "mgaCode": "50YNCQ3J3D8H9MFL",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK8",
+    "mgaCode": "50Y4E3HXAX41F0D0",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statkraft Energi AS Nett",
+    "mgaName": "SK9",
+    "mgaCode": "50Y0AMA5M32KAJDM",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Skagerak Kraft Nett",
+    "mgaName": "SKAGK1",
+    "mgaCode": "50YB3EUUFGRDNCQB",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Skagerak Kraft Nett",
+    "mgaName": "SKAGK2",
+    "mgaCode": "50YKF24QV9G7SOOW",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Skagerak Kraft Nett",
+    "mgaName": "SKAGK3",
+    "mgaCode": "50YUFGRDNCQ3J3DI",
+    "mgaType": "PRODUCTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Lede AS",
+    "mgaName": "SKAGN1",
+    "mgaCode": "50YEG9OAVHDALCB2",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Lede AS",
+    "mgaName": "SKAGN3",
+    "mgaCode": "50YREKQ2JIWNQI2B",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Lede AS",
+    "mgaName": "SKAGN4",
+    "mgaCode": "50YAK9N0G0A5E6JB",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Smisto Kraft AS",
+    "mgaName": "SMISTO1",
+    "mgaCode": "50YUDBFILYEFHPL9",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Felleskjøpet Nett Vaksdal",
+    "mgaName": "SMKN1",
+    "mgaCode": "50Y57T7CCAV0013S",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Småkraft AS Nett",
+    "mgaName": "SMKN2",
+    "mgaCode": "50YAFSY2MXW8BD6S",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Småkraft AS Nett",
+    "mgaName": "SMKN3",
+    "mgaCode": "50YOF41003TZ2AXF",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Småkraft AS Nett",
+    "mgaName": "SMKN4",
+    "mgaCode": "50YCS7HCAV0013T5",
+    "mgaType": "PRODUCTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN1",
+    "mgaCode": "50YXY3H7Q1NT7E5K",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN11",
+    "mgaCode": "50YGEAL-AABJ1ZG7",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN12",
+    "mgaCode": "50Y003TZ2AXX811M",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN13",
+    "mgaCode": "50YXAKFVSAM50X4J",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN14",
+    "mgaCode": "50YQ4B2NIJIMG9GG",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN15",
+    "mgaCode": "50Y7DNUK95649Y1B",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN16",
+    "mgaCode": "50YX5DEXY3H7Q1NC",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN18",
+    "mgaCode": "50YQ6Y3HC11N26EC",
+    "mgaType": "BORDER",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN19",
+    "mgaCode": "50YF01E570F2MKBM",
+    "mgaType": "BORDER",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN2",
+    "mgaCode": "50YLMKPCCC0GAIL5",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN20",
+    "mgaCode": "50Y8S10EBDDS2ZLH",
+    "mgaType": "BORDER",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN21",
+    "mgaCode": "50YB1BAHKNG1C6UW",
+    "mgaType": "BORDER",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN3",
+    "mgaCode": "50YCCC0GAILNG1IK",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN4",
+    "mgaCode": "50YUUFGRDNCQ3E34",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN5",
+    "mgaCode": "50YCA2FH88--EMXQ",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN6",
+    "mgaCode": "50YPXYW0BHOBGFU7",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Statnett SF",
+    "mgaName": "SN8",
+    "mgaCode": "50YD8FIKDZF3SOEN",
+    "mgaType": "TRANSMISSION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Sygnir AS",
+    "mgaName": "SOGNE1",
+    "mgaCode": "50Y18C0G-CR1SPKW",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Netera AS",
+    "mgaName": "SUNNDAL1",
+    "mgaCode": "50YO-DD05AYDXGP1",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "BKK AS",
+    "mgaName": "SUNNFJD1",
+    "mgaCode": "50YK05ZHDDCGA4AK",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "BKK AS",
+    "mgaName": "SUNNFJD3",
+    "mgaCode": "50YC2DC3GIA90PA0",
+    "mgaType": "REGIONAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "S-NETT AS",
+    "mgaName": "SVORKA1",
+    "mgaCode": "50YAILNG1I6VRHZB",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Straumen Nett AS",
+    "mgaName": "SYKKYLV1",
+    "mgaCode": "50YDA404O9ZAEG9T",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Aneo AS – Nett",
+    "mgaName": "TEK1",
+    "mgaCode": "50YB8JB9FOGF4VGI",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Aneo AS – Nett",
+    "mgaName": "TEK2",
+    "mgaCode": "50Y8S01EACCR2YKC",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Aneo AS – Nett",
+    "mgaName": "TEK3",
+    "mgaCode": "50YAV0X47DWY3C73",
+    "mgaType": "PRODUCTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Tensio TS AS",
+    "mgaName": "TEN1",
+    "mgaCode": "50Y0BEK019BDW7HG",
+    "mgaType": "REGIONAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Tensio TS AS",
+    "mgaName": "TEN2",
+    "mgaCode": "50YNHYVCO7C9CFSA",
+    "mgaType": "REGIONAL",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Tensio TS AS",
+    "mgaName": "TEN3",
+    "mgaCode": "50YK1IMY4GSGBS9J",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Tinfos AS Nett",
+    "mgaName": "TINFO1",
+    "mgaCode": "50YAVHDALCBGQAAI",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Tinfos AS Nett",
+    "mgaName": "TINFO2",
+    "mgaCode": "50YLMVD8RTBHY2WU",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Småkraft AS Nett",
+    "mgaName": "TINFO4",
+    "mgaCode": "50YG6HF7DMDD2TEG",
+    "mgaType": "PRODUCTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Stannum AS",
+    "mgaName": "TINN1",
+    "mgaCode": "50YJDAXMKFVS9M4X",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Titania AS Nett",
+    "mgaName": "TITANIA1",
+    "mgaCode": "50YD7BRHEGPM4G1L",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Noranett Hadsel AS",
+    "mgaName": "TROLLF1",
+    "mgaCode": "50YIV1POD8P6ANDW",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Arva AS",
+    "mgaName": "TROMS1",
+    "mgaCode": "50YXBU3F1E25LBGK",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "BKK AS",
+    "mgaName": "TYSNES1",
+    "mgaCode": "50YCO7C9CFS8ABKD",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Ulefos Kraftverk DA",
+    "mgaName": "ULEFO1",
+    "mgaCode": "50YJH0AW0Y58EXYZ",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Uvdal Kraftforsyning",
+    "mgaName": "UVDAL1",
+    "mgaCode": "50YD80JRSQVHBI6V",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Sygnir AS",
+    "mgaName": "VADHEIM1",
+    "mgaCode": "50YBQDXVFCNFEJSJ",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Griug AS",
+    "mgaName": "VALDRES1",
+    "mgaCode": "50Y6GCP57FHC1DN0",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Vestall AS",
+    "mgaName": "VÅLSK1",
+    "mgaCode": "50YD88QX5N1M4DO1",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Vang Energiverk AS",
+    "mgaName": "VANG1",
+    "mgaCode": "50YGD-PNHYVCO7CJ",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Barents Nett AS",
+    "mgaName": "VARNG1",
+    "mgaCode": "50YGORTM5BC0LN20",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Barents Nett AS",
+    "mgaName": "VARNG2",
+    "mgaCode": "50YC8R2BT72WEMM7",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Vevig AS",
+    "mgaName": "VEVIG1",
+    "mgaCode": "50YTXA640FCP5KPV",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Vevig AS",
+    "mgaName": "VEVIG2",
+    "mgaCode": "50YL7BHE5AXXBJUY",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO3",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Etna Nett AS",
+    "mgaName": "VOKKS1",
+    "mgaCode": "50Y1DN1BD4PXYW-C",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO1",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Tendranett AS",
+    "mgaName": "VOSS1",
+    "mgaCode": "50YPCDC0BBILOG11",
+    "mgaType": "REGIONAL",
+    "mba": "NO5",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Vest-Telemark Kraftlag AS Nett",
+    "mgaName": "VTELE1",
+    "mgaCode": "50YABKF2GP4EG7SW",
+    "mgaType": "REGIONAL",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Vest-Telemark Kraftlag AS Nett",
+    "mgaName": "VTELE2",
+    "mgaCode": "50YO07IUJEVCBSCT",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO2",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Yara Norge AS, Yara Glomfjord Nett",
+    "mgaName": "YARA1",
+    "mgaCode": "50YBDMJ0PZ1-8GH3",
+    "mgaType": "INDUSTRIAL",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Vissi AS",
+    "mgaName": "YMBER1",
+    "mgaCode": "50YBD4PXYW-NHNBA",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Vissi AS",
+    "mgaName": "YMBER3",
+    "mgaCode": "50Y6VFHZFJV1DPD4",
+    "mgaType": "DISTRIBUTION",
+    "mba": "NO4",
+    "country": "NO"
+  },
+  {
+    "dsoName": "Vissi AS",
+    "mgaName": "YMBER4",
+    "mgaCode": "50YDLYE3CQL8AVAV",
+    "mgaType": "REGIONAL",
+    "mba": "NO4",
+    "country": "NO"
+  }
+]
